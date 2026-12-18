@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,20,24&height=230&section=header&text=Phishing%20Website%20Detection&fontSize=50&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=Using%20Interpretable%20Logistic%20Regression&descSize=22&descAlignY=58" alt="Phishing Website Detection" />
+  <img src="header.svg" width="100%" alt="Phishing Website Detection" />
 </p>
 
 <p align="center">
@@ -8,6 +8,7 @@
 
 <p align="center">
   <img src="https://img.shields.io/badge/Python-3.10%2B-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
+  <img src="https://img.shields.io/badge/Google%20Colab-Notebook-F9AB00?style=for-the-badge&logo=googlecolab&logoColor=white" alt="Google Colab" />
   <img src="https://img.shields.io/badge/scikit--learn-ML-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white" alt="scikit-learn" />
   <img src="https://img.shields.io/badge/pandas-Data-150458?style=for-the-badge&logo=pandas&logoColor=white" alt="pandas" />
   <img src="https://img.shields.io/badge/NumPy-Math-013243?style=for-the-badge&logo=numpy&logoColor=white" alt="NumPy" />
@@ -75,7 +76,7 @@ The task is to identify whether a website is legitimate or phishing from its URL
 | ♻️ **Duplicates** | 5,206 duplicate rows detected |
 
 > [!IMPORTANT]
-> **Data leakage prevention:** Duplicate rows are removed before the train-test split so identical samples never appear in both sets. The `DROP_DUPLICATES` flag in `Phishing_Project/phishing_detection.py` controls whether duplicates are dropped or retained.
+> **Data leakage prevention:** Duplicate rows are removed before the train-test split so identical samples never appear in both sets. The `DROP_DUPLICATES` flag in the `Phishing_Project/phishing_detection.ipynb` notebook controls whether duplicates are dropped or retained.
 
 > [!NOTE]
 > **Citation:** Please cite the original UCI *Phishing Websites Dataset* (UCI ID: `327`) when using this data in academic work.
@@ -210,7 +211,7 @@ flowchart LR
 > [!TIP]
 > **Ethics & Privacy:** The project uses an existing academic dataset and does not require interacting with actual phishing websites. It is focused on **defensive cybersecurity research**.
 
-**🔁 Reproducibility:** The original UCI dataset is cited, and the Python code, feature-selection results, preprocessing steps, and evaluation metrics are shared in this repository.
+**🔁 Reproducibility:** The original UCI dataset is cited, and the Google Colab notebook (`.ipynb`), feature-selection results, preprocessing steps, and evaluation metrics are shared in this repository.
 
 ---
 
@@ -218,7 +219,7 @@ flowchart LR
 ```text
 .
 ├── Phishing_Project/
-│   ├── phishing_detection.py
+│   ├── phishing_detection.ipynb
 │   └── results/
 │       ├── calibration_curve.png
 │       ├── class_distribution.png
@@ -239,11 +240,15 @@ flowchart LR
 ---
 
 ## 🚀 How to Run
-```bash
-pip install pandas numpy scikit-learn statsmodels seaborn matplotlib scipy ucimlrepo
-python Phishing_Project/phishing_detection.py
+This project was implemented as a Jupyter notebook (`.ipynb`) in **Google Colab**.
+
+1. Open [Google Colab](https://colab.research.google.com/) and upload `Phishing_Project/phishing_detection.ipynb`.
+2. Upload the dataset file (`Training Dataset.arff` or `phishing.csv`) from the **Files** panel. If none is found, the notebook tries to download it from UCI automatically.
+3. Install the dependencies in a cell:
+```python
+!pip install pandas numpy scikit-learn statsmodels seaborn matplotlib scipy ucimlrepo
 ```
-Place the dataset file (`Training Dataset.arff` or `phishing.csv`) next to the script. If none is found, the script tries to download it from UCI automatically. All tables and figures are saved in the `results/` folder.
+4. Select **Runtime → Run all**. All tables and figures are saved in the `results/` folder of the Colab session, so download them before the session ends.
 
 ---
 
@@ -295,5 +300,5 @@ Place the dataset file (`Training Dataset.arff` or `phishing.csv`) next to the s
 </p>
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,20,24&height=120&section=footer" alt="footer" />
+  <img src="footer.svg" width="100%" alt="Think before you click" />
 </p>
