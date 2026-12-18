@@ -296,7 +296,7 @@ This project was implemented as a Jupyter notebook (`.ipynb`) in **Google Colab*
 <br/>
 
 <p align="center">
-  <i>If you find this project useful, consider giving it a ⭐</i>
+  <i>If you find this project useful, then consider giving it a ⭐</i>
 </p>
 
 <p align="center">
